@@ -1,0 +1,94 @@
+/* GLOBAL STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #0A0A0A;
+    color: white;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+span { color: #00f2ff; }
+
+/* NAVIGATION */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10%;
+    background: rgba(0, 0, 0, 0.95);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.logo-img {
+    height: 45px; /* Perfect size for your logo */
+    width: auto;
+    object-fit: contain;
+}
+
+.nav-links { display: flex; list-style: none; }
+.nav-links li { margin-left: 25px; }
+.nav-links a { text-decoration: none; color: white; transition: 0.3s; font-size: 0.95rem; }
+.nav-links a:hover, .nav-links a.active { color: #00f2ff; }
+
+/* BUTTONS */
+.btn {
+    padding: 10px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.btn-primary { background: #00f2ff; color: black; border: none; }
+.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 0 15px #00f2ff; }
+
+.btn-outline { border: 2px solid #00f2ff; color: #00f2ff; }
+.btn-outline:hover { background: #00f2ff; color: black; }
+
+/* SECTIONS */
+.page-header { padding: 80px 10% 30px; text-align: center; background: #0f0f0f; }
+.page-header h1 { font-size: 3rem; }
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 40px 10%;
+}
+
+.card {
+    background: #151515;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+.card:hover { border-color: #00f2ff; transform: translateY(-5px); }
+
+/* FOOTER */
+footer { padding: 40px; text-align: center; background: #050505; color: #555; font-size: 0.9rem; }
+
+@media (max-width: 768px) {
+    .navbar { padding: 15px 5%; }
+    .nav-links { display: none; } /* Mobile menu simplified */
+}
